@@ -6,7 +6,7 @@ loader = PyPDFLoader('documentLoader/368.pdf')
 docs = loader.load()
 
 splitter = CharacterTextSplitter(
-    chunk_size=200,
+    chunk_size=500,
     chunk_overlap=0,
     separator=''
 )
