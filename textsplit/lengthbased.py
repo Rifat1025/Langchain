@@ -1,12 +1,12 @@
 from langchain.text_splitter import CharacterTextSplitter
 from langchain_community.document_loaders import PyPDFLoader
 
-loader = PyPDFLoader('documentLoader/368.pdf')
+loader = PyPDFLoader('/home/riifat/LangChain/368.pdf')
 
 docs = loader.load()
 
 splitter = CharacterTextSplitter(
-    chunk_size=500,
+    chunk_size=5000,
     chunk_overlap=0,
     separator=''
 )
